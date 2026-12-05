@@ -1,0 +1,17 @@
+{
+  "features": [
+    "default",
+    "std"
+  ],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "module_name_overrides": {
+    "libread_fonts": "libread_fonts_0_47",
+    "libyoke": "libyoke_icu23"
+  },
+  "workspace_excludes": [
+    "fuzz",
+    "harfrust_capi",
+    "hr-shape"
+  ]
+}
