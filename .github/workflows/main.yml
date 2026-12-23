@@ -18,7 +18,7 @@ jobs:
         rust: [stable]
     steps:
     - name: Checkout
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
 
     - name: Build without std
       run: cargo build --no-default-features --features=libm
@@ -141,7 +141,7 @@ jobs:
       matrix:
         features: [libm, "libm,tracing"]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: install stable toolchain
         uses: dtolnay/rust-toolchain@stable
